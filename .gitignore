@@ -1,0 +1,26 @@
+# Python & Django
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.sqlite3
+media/
+staticfiles/
+
+# Environment variables (أهم سطر لحماية كلمات السر والمفاتيح)
+.env
+.env.*
+!.env.example
+
+# Node & React
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
