@@ -41,6 +41,8 @@ INSTALLED_APPS = [
     "rest_framework",
     "corsheaders",
     "channels",
+    # Local apps
+    "accounts",
 ]
 
 MIDDLEWARE = [
@@ -108,6 +110,7 @@ AUTH_PASSWORD_VALIDATORS = [
         'NAME': 'django.contrib.auth.password_validation.NumericPasswordValidator',
     },
 ]
+AUTH_USER_MODEL = "accounts.User"
 
 
 # Internationalization
