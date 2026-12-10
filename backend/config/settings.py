@@ -43,6 +43,7 @@ INSTALLED_APPS = [
     "channels",
     # Local apps
     "accounts",
+    "workspaces",
 ]
 
 MIDDLEWARE = [
